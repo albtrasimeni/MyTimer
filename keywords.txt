@@ -1,0 +1,27 @@
+#######################################
+# Syntax Coloring Map For MyTimer
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+
+MyTimer	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+
+start	KEYWORD2
+stop	KEYWORD2
+check	KEYWORD2
+setPriority	KEYWORD2
+getPriority	KEYWORD2
+setInterval	KEYWORD2
+getInterval	KEYWORD2
+isActive	KEYWORD2
+remaining	KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
